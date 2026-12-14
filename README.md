@@ -1,44 +1,33 @@
-# 🐉 Gorod Krovi Easter Egg Guide
+# Gorod Krovi Guide
 
-![Gorod Krovi Guide](https://raw.githubusercontent.com/PHTMGatt/12-React-Portfolio/main/src/assets/photos/GK.png)
+> **Retired.** This was one of the original one-map sites behind Zombies Hub 1.0, and its own site is offline. The current guide is live at **[Zombies Hub 2.0](https://zombies-hub-2-0.onrender.com/maps/gorod-krovi)** ([source](https://github.com/PHTMGatt/Zombies-Hub-2.0)).
 
-A modern, React-based guide for completing the **Gorod Krovi** Zombies Easter Egg — including valve puzzles, trophy challenges, buildables, and the final boss fight.
+A walkthrough site for *Love and War*, the main Easter egg on the Call of Duty Zombies map Gorod Krovi.
 
-## 🚀 Features
+![Gorod Krovi guide main page](docs/portfolio/cover.webp)
 
-- 🔧 Valve Solver with dropdown logic
-- 🛠 Buildables checklist (Shield, Dragon Wings, etc.)
-- 🏆 Trophy Challenge walkthrough
-- 🧠 Main EE Steps + Boss Fight breakdown
-- ⚡ Fast, responsive design powered by Vite
+Solo project by Bryen Gatt, 2025. Kept as the "before" picture: each map was its own app and its own site until 2.0 brought them together.
 
-## 📁 Project Structure
+## What is in it
 
-```
-src/
-├── components/       # Reusable components (Nav, Header, StepCard, etc.)
-├── data/             # Valve combos, build steps, trophies
-├── pages/            # Individual guide pages (Main, Solver, Boss, etc.)
-├── styles/           # CSS modules for all components + pages
-├── App.jsx           # Main component layout
-└── main.jsx          # Vite entry point
-```
+- The main quest steps, trophy challenges, buildables and the boss fight
+- **A valve solver:** choose where the Master Code Cylinder starts and ends, and it lists the valve settings
 
-## 🛠 Run Locally
+Built with React 18, React Router and Vite.
+
+## Run it locally
+
+Needs Node.js 20 or newer.
 
 ```bash
+git clone https://github.com/PHTMGatt/Gorod-Krovi-Guide.git
+cd Gorod-Krovi-Guide
 npm install
-npm run dev
+npm run dev       # http://localhost:5173
 ```
 
-## 📦 Build for Render
+There are no automated tests, and the packages are from 2025. Fine for a look on your own machine; update them before hosting it anywhere.
 
-```bash
-npm run build
-```
+## Credits
 
-Render auto-detects the build output in `dist/`.
-
-## 📜 License
-
-MIT — see `LICENSE` file for details.
+A fan project, not connected to Activision or Treyarch. Call of Duty names and images belong to their owners. The code is under the [MIT License](LICENSE).

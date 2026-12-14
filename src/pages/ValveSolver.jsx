@@ -17,6 +17,9 @@ const ValveSolver = () => {
     'Tank Station',
   ];
 
+  // The table has no entry for a valve paired with itself.
+  const sameValve = greenValve !== '' && greenValve === cylinderLocation;
+
   const handleSolve = () => {
     const match = valveSolutions.find(
       (entry) =>
@@ -78,11 +81,13 @@ const ValveSolver = () => {
 
           <button
             onClick={handleSolve}
-            disabled={!greenValve || !cylinderLocation}
+            disabled={!greenValve || !cylinderLocation || sameValve}
           >
             Solve
           </button>
         </div>
+
+        {sameValve && <p role="status">Choose two different valves.</p>}
 
         {solution && (
           <div className="valve-solution">
